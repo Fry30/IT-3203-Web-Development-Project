@@ -15,20 +15,27 @@ h1 {
                 background-color: gray; padding: 20px;
             }
 
+
             p {
                 text-align: center;
             }
 
             div, section
             {
-                border: 1px solid blue;
+                border: 1px solid rgb(0, 140, 255);
                 padding: 5px;
             }
 
             div{
   display: grid;
   grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
-  gap: 5px;
-  width: 400px;
-  column-height: 60px;
+  gap: 9px;
+  width: 1500px;
+  row-height: 30px;
+}
+
+.extend
+{
+  grid-column: span 2;
+  grid-row: span 3;
 }
