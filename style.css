@@ -1,6 +1,7 @@
 h1 {
-                color: lightcyan;
+                color: black;
             }
+            
 
             a{
                 display: inline-block;
@@ -13,3 +14,21 @@ h1 {
             nav {
                 background-color: gray; padding: 20px;
             }
+
+            p {
+                text-align: center;
+            }
+
+            div, section
+            {
+                border: 1px solid blue;
+                padding: 5px;
+            }
+
+            div{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+  gap: 5px;
+  width: 400px;
+  column-height: 60px;
+}
