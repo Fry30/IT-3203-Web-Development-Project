@@ -2,7 +2,7 @@ h1 {
                 color: black;
             }
             
-
+            /* For the size and placement of the buttons. */
             a{
                 display: inline-block;
                 background-color: rgb(0, 140, 255); padding: 10px;
@@ -13,10 +13,18 @@ h1 {
 
             nav {
                 background-color: gray; padding: 20px;
+                display: flex;
+                justify-content: center;
+                gap: 10px;  
             }
 
-
+            /* To center text that is in <p>. */
             p {
+                text-align: center;
+            }
+
+            /* For the id. */
+            #tCenter {
                 text-align: center;
             }
 
@@ -26,16 +34,17 @@ h1 {
                 padding: 5px;
             }
 
-            div{
-  display: grid;
-  grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
-  gap: 9px;
-  width: 1500px;
-  row-height: 30px;
-}
+            div
+            {
+                display: grid;
+                grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+                gap: 9px;
+                width: 7660px;
+                row-height: 30px;
+            }
 
-.extend
-{
-  grid-column: span 2;
-  grid-row: span 3;
-}
+            .extend
+            {
+                grid-column: span 2;
+                grid-row: span 3; 
+            }
