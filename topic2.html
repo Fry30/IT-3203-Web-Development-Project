@@ -18,10 +18,100 @@
 
 </div>
 
-<h1>My First Heading</h1>
-<p>My first paragraph.</p>
+<h1 id="tCenter">History of the Web Server</h1>
 
-<table border="10" cellpadding="10" cellspacing="15">
+<h3 class="tGray">CERN httpd</h3>
+<p style="font-size: 20px">The first web server was created by Tim Berners-Lee in
+   1990 which was named CERN httpd. CERN httpd handed out 
+   hypertext documents on request which turned a bunch of 
+   files on a workstation that anyone who was on the 
+   network can look at and even though it wasn’t dazzling 
+   at its time, it did something revolutionary. CERN httpd 
+   retired in the mid-90s but it remains as an important 
+   part in the history of web servers which is the 
+   skeleton of almost every web server you use today.
+</p>
+
+<h3 class="tGray">NCSA HTTPd</h3>
+<p style="font-size: 20px">After CERN httpd, more web servers would be created such as NCSA HTTPd which was 
+    developed at the National Center for Supercomputing 
+    Applications (NCSA) in the early 1990s, and it was 
+    known for doing two things that would be important. 
+    The first thing was that it made deploying a web 
+    server on Unix boxes easier and the second thing it 
+    did was introducing the Common Gateway Interface (CGI) 
+    which made it possible to execute outside programs in 
+    response to HTTP requests.
+</p>
+
+<h3 class="tGray">Apache HTTP Server</h3>
+<p style="font-size: 20px">
+    In 1995, a group of administrators known as the Apache 
+    Group who were known for running large websites released 
+    the Apache HTTP Server. This server was created when Rob 
+    McCool, who was a lead developer on NCSA HTTPd, left NCSA. 
+    Because of this, the progress on NCSA HTTPd slowed down but 
+    the Apache group fixed bugs and added features by maintaining 
+    their own patch sets. Apache HTTP Server was based on the NCSA 
+    HTTPd codebase because of this and by April 1996, Apache HTTP 
+    Server surpassed NCSA HTTPd to become the most widely used web 
+    server on the internet. 
+</p>
+
+<h3 class="tGray">Zeus Web Server</h3>
+<p style="font-size: 20px">
+    Another web server that released in the mid-1990s was 
+    Zeus Web Server. Designed from the ground up by 
+    Cambridge-based Zeus Technology, Zeus Web Server was 
+    created for speed on Unix and Unix-like platforms. 
+    This web server did not do well in terms of sales, 
+    but it was interesting because of the two things it 
+    was able to accomplish. The first thing was that it 
+    demonstrated that event-driven, highly tuned HTTP 
+    engines could handle far more concurrent connections 
+    than the traditional “process per connection” model. 
+    The second thing was that it helped push the industry 
+    toward treating HTTP serving as a performance 
+    engineering discipline and not just a background 
+    utility.
+</p>
+
+<h3 class="tGray">LiteSpeed</h3>
+<p style="font-size: 20px">
+    In 2003, a new web server released which was designed 
+    to be a replacement for Apache. This web server was 
+    called LiteSpeed and unlike Apache, it provided faster 
+    processing speeds and supported multiple web technologies 
+    like Python. Even though LiteSpeed has these benefits, 
+    the community it had was small and while Apache was 
+    free to use, you need to pay a license for LiteSpeed 
+    if you wanted access to some of its advanced features.
+</p>
+
+<h3 class="tGray">Nginx</h3>
+<p style="font-size: 20px">
+    In 2004 a new web server launched which went on to be 
+    one of the most common web servers used today and that 
+    is nginx. Nginx was created by a Russian software 
+    engineer named Igor Sysoev and it had one main purpose 
+    which was to solve the C10K problem. The “C” stands 
+    for “concurrent” and the “10k” stands for 10 thousand 
+    connections and unlike the other web servers during 
+    that time, the approach nginx took to solve the problem 
+    involved handling thousands of connections under a 
+    single thread which allowed the server to handle a 
+    larger number of requests while greatly reducing the 
+    stress on the server’s hardware. Because of this ability 
+    that nginx can do, a few administrators decided to use 
+    it and even though it had a slow start, it would become 
+    one of the most used web servers today.
+</p>
+
+<p style="font-size: 20px; color:rgb(0, 140, 255)">
+    Below is a table to summarize each of the web servers.
+</p>
+
+<table border="10" cellpadding="10" cellspacing="15" align="center">
     <tr>
         <th width="10" colspan="6">Web Servers</th>
     </tr>
@@ -41,14 +131,19 @@
         <td width="100" colspan="2">December 24, 1990</td>   
     </tr>
     <tr>
-        <td>Tuesday</td>
-        <td>8:00 a.m.</td>
-        <td>XPath</td>
+        <td width="100">Apache HTTP Server</td>
+        <td width="100" colspan="2">Apache Group</td>
+        <td width="100" colspan="2">December 1, 1995</td>
     </tr>
     <tr>
-      <td>Wednesday</td>
-      <td>8:00 a.m.</td>
-      <td>XSL Formatting Objects</td>
+      <td width="100">Zeus Web Server</td>
+      <td width="100" colspan="2">Zeus Technology</td>
+      <td width="100">1995</td>
+    </tr>
+    <tr>
+      <td width="100">LiteSpeed</td>
+      <td width="100" colspan="2">LiteSpeed Technologies</td>
+      <td width="100">July 1, 2003</td>
     </tr>
 </table>
 

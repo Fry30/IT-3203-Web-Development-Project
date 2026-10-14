@@ -18,14 +18,20 @@ h1 {
                 gap: 10px;  
             }
 
-            /* To center text that is in <p>. */
+            /* To center and change the color of the text that is in <p>. */
             p {
                 text-align: center;
+                color: rgb(0, 140, 255);
             }
 
             /* For the id. */
             #tCenter {
                 text-align: center;
+            }
+
+            /* For the class */
+            .tGray {
+                color:gray;
             }
 
             div, section
