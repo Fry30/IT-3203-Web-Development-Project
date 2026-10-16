@@ -2,6 +2,11 @@ h1 {
                 color: black;
             }
             
+            /* To make the page titles change colors when the mouse hovers over it. */
+            h1:hover {
+                color: rgb(0, 140, 255);
+            }
+            
             /* For the size and placement of the buttons. */
             a{
                 display: inline-block;
@@ -9,6 +14,12 @@ h1 {
                 margin: 5px; font-size: 30px;
                 color: white;
                 text-decoration: none;
+            }
+            
+            /* To make the buttons change colors when the mouse hovers over it. */
+            a:hover {
+                color: rgb(0, 140, 255);
+                background-color: white;
             }
 
             nav {
