@@ -1,18 +1,22 @@
-h1 {
+            /* To make the text in h1s black and to make sure they only turn blue when the
+            mouse hovers over the letters. Copilot was used for some of the code. */
+            h1 {
                 color: black;
-            }
-
-            /* To change the background color of the entire website */
-            body {
-                background-color: #f7f4f4f5;
+                width: fit-content;
+                margin-inline: auto;
             }
 
             /* To make the page titles change colors when the mouse hovers over it. */
             h1:hover {
                 color: rgb(0, 140, 255);
             }
+
+            /* To change the background color of the entire website */
+            body {
+                background-color: #f7f4f4f5;
+            }
             
-            /* For the size and placement of the buttons. */
+            /* For the size and placement of the buttons. Copilot was used for some of the code. */
             a{
                 display: inline-block;
                 background-color: rgb(0, 140, 255); padding: 10px;
@@ -32,9 +36,12 @@ h1 {
                 color: white;
                 background-color: rgb(0, 140, 255);
             }
-
+            
+            /* To generate a grid for the website. Copilot was used for some of the code. */
             nav {
+                grid-column: 1/-1;
                 background-color: gray; padding: 20px;
+                padding: 20px;
                 display: flex;
                 justify-content: center;
                 gap: 10px;  
@@ -42,17 +49,34 @@ h1 {
 
             div, section
             {
-                border: 1px solid rgb(0, 140, 255);
+                border: 5px solid rgb(0, 140, 255);
                 padding: 5px;
             }
-
+            
+            /* Copilot was used for some of the code. */
             div
             {
                 display: grid;
                 grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
                 gap: 9px;
-                width: 7660px;
-                row-height: 30px;
+                width: 100%;
+                box-sizing: border-box;
+            }
+
+            diva, section
+            {
+                border: 1px solid rgb(0, 140, 255);
+                padding: 5px;
+            }
+            
+            /* Copilot was used for some of the code. */
+            diva
+            {
+                display: grid;
+                grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+                gap: 9px;
+                width: 100%;
+                box-sizing: border-box;
             }
 
             .extend
@@ -81,4 +105,9 @@ h1 {
             img {
                 display: block;
                 margin: 0 auto;
+            }
+
+            /* To chnage the color of the footer. */
+            footer {
+                background-color: black;
             }
