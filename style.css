@@ -1,7 +1,12 @@
 h1 {
                 color: black;
             }
-            
+
+            /* To change the background color of the entire website */
+            body {
+                background-color: #f7f4f4f5;
+            }
+
             /* To make the page titles change colors when the mouse hovers over it. */
             h1:hover {
                 color: rgb(0, 140, 255);
@@ -22,27 +27,17 @@ h1 {
                 background-color: white;
             }
 
+            /* To make the boxes in the tables change colors when the mouse hovers over them. */
+            tr:hover {
+                color: white;
+                background-color: rgb(0, 140, 255);
+            }
+
             nav {
                 background-color: gray; padding: 20px;
                 display: flex;
                 justify-content: center;
                 gap: 10px;  
-            }
-
-            /* To center and change the color of the text that is in <p>. */
-            p {
-                text-align: center;
-                color: rgb(0, 140, 255);
-            }
-
-            /* For the id. */
-            #tCenter {
-                text-align: center;
-            }
-
-            /* For the class */
-            .tGray {
-                color:gray;
             }
 
             div, section
@@ -64,4 +59,26 @@ h1 {
             {
                 grid-column: span 2;
                 grid-row: span 3; 
+            }
+
+            /* To center and change the color of the text that is in <p>. */
+            p {
+                text-align: center;
+                color: rgb(0, 140, 255);
+            }
+
+            /* For the id. */
+            #tCenter {
+                text-align: center;
+            }
+
+            /* For the class */
+            .tGray {
+                color:gray;
+            }
+
+            /* To center the images. */
+            img {
+                display: block;
+                margin: 0 auto;
             }
