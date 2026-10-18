@@ -8,7 +8,25 @@
                 background-color: #f7f4f4f5;
             }
             
-            /* For the size and placement of the buttons. Copilot was used for some of the code. */
+            /*To change the color of the text in the lists. */
+            ul {
+                color: rgb(0, 140, 255);
+            }
+
+            /* To change the font of the text in the <h> and <ut> tags. */
+            h1.h {
+                font-family: "Copperplate", fantasy;
+            }
+
+            #e {
+                font-family: 'Lucida Console';
+            }
+
+            dt.l {
+                font-family: "Copperplate", fantasy;
+            }
+            
+            /* For the size and placement of the buttons.*/
             a{
                 display: grid;
                 row-gap: 1px;
@@ -47,33 +65,21 @@
                 border: 5px solid rgb(0, 140, 255);
                 padding: 1px;
             }
-            
-            /* Copilot was used for some of the code. */
-            /*div
-            {
-                display: grid;
-                grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
-                gap: 9px;
-                width: 100%;
-                box-sizing: border-box;
-            }*/
-
-            diva, section
-            {
-                border: 1px solid rgb(0, 140, 255);
-                padding: 5px;
-            }
-
-            .extend
-            {
-                grid-column: span 2;
-                grid-row: span 3; 
-            }
 
             /* To center and change the color of the text that is in <p>. */
             p {
                 text-align: center;
                 color: rgb(0, 140, 255);
+            }
+
+            /*To change the font of the text in the <p> tags.*/
+            p.a {
+                font-family: 'Lucida Console';
+            }
+            
+            /*To change the font of the text in the footer tags.*/
+            p.f {
+                font-family: "Copperplate", fantasy;
             }
 
             /* For the id. */
