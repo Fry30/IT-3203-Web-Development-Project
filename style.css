@@ -75,7 +75,7 @@
                 font-family: 'Lucida Console';
             }
             
-            /* To change the font of the text in the footer tags. */
+            /* To change the font of the text in the <footer> tags. */
             p.f {
                 font-family: "Copperplate", fantasy;
             }
