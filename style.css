@@ -47,20 +47,21 @@
                 flex-wrap: wrap;
                 gap: 10px;  
             }
-
+            
+            /* For the border of the grid. */
             div, section
             {
                 border: 5px solid rgb(0, 140, 255);
                 padding: 1px;
             }
 
-            /* To center and change the color of the text that is in <p>. */
+            /* To center and change the color of the text that is in the <p> tags. */
             p {
                 text-align: center;
                 color: rgb(0, 140, 255);
             }
 
-            /* To change the color of the text that is in <th> and <td>. */
+            /* To change the color of the text that is in <th> and <td> tags. */
             th {
                 color: rgb(0, 140, 255);
             }
@@ -69,12 +70,12 @@
                 color: rgb(0, 140, 255);
             }
 
-            /*To change the font of the text in the <p> tags.*/
+            /* To change the font of the text in the <p> tags. */
             p.a {
                 font-family: 'Lucida Console';
             }
             
-            /*To change the font of the text in the footer tags.*/
+            /* To change the font of the text in the footer tags. */
             p.f {
                 font-family: "Copperplate", fantasy;
             }
@@ -83,21 +84,24 @@
             h1.h {
                 font-family: 'Lucida Console';
             }
-
+            
+            /* The id version. */
             #e {
                 font-family: 'Lucida Console';
             }
 
-            /* To change the font and color of the text in the <dt>, <dd>, and <li> tags. */
+            /* To change the font and color of the text in the <dt> tags. */
             #l {
                 font-family: 'Lucida Console';
             }
-
+            
+            /* To change the font and color of the text in the <dd> tags. */
             dd.o {
                 font-family: 'Lucida Console';
                 color: rgb(0, 140, 255);
             }
-
+            
+            /* To change the font and color of the text in the <li> tags. */
             li.s {
                 font-family: 'Lucida Console';
             }
@@ -111,12 +115,12 @@
                 font-family: 'Lucida Console';
             }
 
-            /* For the id. */
+            /* To center the titles on the page. */
             #tCenter {
                 text-align: center;
             }
 
-            /* For the class */
+            /* To make the section titles gray. */
             .tGray {
                 color:gray;
             }
