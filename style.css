@@ -179,24 +179,24 @@
             }
 
             .option:hover {
-                background-color: #007bff;
+                background-color: rgb(0, 140, 255);
                 color: #fff;
             }
 
             .timer {
                 font-size: 1.2em;
                 margin-bottom: 20px;
-                color: #ff5722;
+                color: rgb(0, 140, 255);
             }
 
             .result {
                 font-size: 1.5em;
-                color: #4caf50;
+                color: rgb(0, 140, 255);
                 display: none;
             }
 
             .restart {
-                background-color: #007bff;
+                background-color: rgb(0, 140, 255);
                 color: #fff;
                 border: none;
                 padding: 10px 20px;
@@ -208,5 +208,6 @@
             }
 
             .restart:hover {
-                background-color: #0056b3;
+                color: rgb(0, 140, 255);
+                background-color: white;
             }

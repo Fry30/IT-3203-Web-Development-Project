@@ -24,23 +24,24 @@ const submitButton = document.getElementById("submit");
 let currentQuestion = 0;
 let score = 0;
 
-let timeLeft = 30;
+let timeLeft = 600;
 let timerInterval;
 const timerEl = document.getElementById('time');
 const questionEl = document.querySelector('.question');
 const optionsEl = document.querySelector('.options');
+const resultMessage = document.getElementById('message');
 const resultEl = document.querySelector('.result');
 const scoreEl = document.getElementById('score');
 const restartButton = document.querySelector('.restart');
 
-// Function to load the question
+// To load the question.
 function loadQuestion() {
     if (currentQuestion >= quizData.length) {
         endQuiz();
         return;
     }
     clearInterval(timerInterval);
-    timeLeft = 30;
+    timeLeft = 600;
     timerEl.textContent = timeLeft;
     startTimer();
     const currentQuiz = quizData[currentQuestion];
@@ -83,6 +84,10 @@ function endQuiz() {
     optionsEl.style.display = 'none';
     resultEl.style.display = 'block';
     scoreEl.textContent = score;
+
+    if (score > 3) {
+        
+    }
     restartButton.style.display = 'block';
 }
 
@@ -91,7 +96,7 @@ restartButton.addEventListener('click', () => {
     // Reset variables
     currentQuestion = 0;
     score = 0;
-    timeLeft = 30;
+    timeLeft = 600;
     timerEl.textContent = timeLeft;
 
     // Reset the display
