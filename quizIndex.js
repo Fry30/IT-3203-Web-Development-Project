@@ -17,6 +17,7 @@ function checkAnswers() {
     // Loop through questions and check answers
     for (let i = 1; i <= totalQuestions; i++) {
         const userAnswer = quizForm["q" + i].value;
+        const feedback = document.createElement("p");
         if (userAnswer === answers["q" + i]) {
             score++;
             feedback.innerHTML = `Correct!`;
