@@ -138,6 +138,41 @@
                 padding: 70px;
             }
             
+            .quiz-container {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+            max-width: 500px;
+            width: 100%;
+           }
+
+            .question {
+            margin-bottom: 15px;
+           }
+
+            button {
+            background-color: #28a745;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            cursor: pointer;
+            border-radius: 4px;
+            font-size: 16px;
+            display: block;
+            margin: 0 auto;
+           }
+
+            button:hover {
+            background-color: #218838;
+            }
+
+            #result {
+            margin-top: 20px;
+            font-weight: bold;
+            text-align: center;
+            }
+            
             /* For the struture of the quiz questions. */
             /*.quiz {
                 max-width: 500px;
@@ -146,10 +181,10 @@
                 background-color: gray;
                 border-radius: 5px;
                 box-shadow: 0 0 10px rgba(198, 222, 60, 0.2);
-            }*/
+            }
 
             .quiz {
-            background: #fff;
+            background: gray;
             border-radius: 12px;
             box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
             width: 90%;
@@ -211,3 +246,4 @@
                 color: rgb(0, 140, 255);
                 background-color: white;
             }
+            */

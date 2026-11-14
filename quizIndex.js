@@ -1,3 +1,44 @@
+// For the timer.
+let timeLeft = 600;
+let timerInterval;
+
+function checkAnswers() {
+    clearInterval(timerInterval);
+    const quizForm = document.getElementById("quiz-form");
+    let score = 0;
+    const totalQuestions = 3;
+// Store correct answers
+    const answers = {
+        q1: "b",
+        q2: "a",
+        q3: "d"
+    };
+    // Loop through questions and check answers
+    for (let i = 1; i <= totalQuestions; i++) {
+        const userAnswer = quizForm["q" + i].value;
+        if (userAnswer === answers["q" + i]) {
+            score++;
+        }
+    }
+    // Display result
+    const resultDiv = document.getElementById("result");
+    resultDiv.innerHTML = `You scored ${score} out of ${totalQuestions}.`;
+}
+
+const quizForm = document.getElementById("quiz-form");
+const timerEl = document.getElementById("time");
+const resultDiv = document.getElementById("result");
+
+timerInterval = setInterval(() => {
+    timeLeft--;
+    timerEl.textContent = timeLeft;
+
+    if (timeLeft <= 0) {
+        clearInterval(timerInterval);
+        quizForm.querySelectorAll("input, button").forEach(control => { control.disabled = true; });
+    }
+}, 1000);
+/*
 // The data for the questions.
 const quizData = [
     {
@@ -111,3 +152,4 @@ restartButton.addEventListener('click', () => {
 
 // Initialize the quiz with the first question
 loadQuestion();
+*/
