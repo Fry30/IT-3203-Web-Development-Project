@@ -6,19 +6,28 @@ function checkAnswers() {
     clearInterval(timerInterval);
     const quizForm = document.getElementById("quiz-form");
     let score = 0;
-    const totalQuestions = 3;
+    const totalQuestions = 10;
 // Store correct answers
     const answers = {
         q1: "b",
         q2: "a",
-        q3: "d"
+        q3: "d",
+        q4: ["a", "c", "d"]
     };
     // Loop through questions and check answers
     for (let i = 1; i <= totalQuestions; i++) {
         const userAnswer = quizForm["q" + i].value;
         if (userAnswer === answers["q" + i]) {
             score++;
+            feedback.innerHTML = `Correct!`;
+            feedback.style.color = "green";
+        } else {
+            feedback.innerHTML = `Incorrect.`;
+            feedback.style.color = "red";
         }
+
+        // Append feedback to each question
+        document.querySelector(`.question:nth-of-type(${i})`).appendChild(feedback);
     }
     // Display result
     const resultDiv = document.getElementById("result");
