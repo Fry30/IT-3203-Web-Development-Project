@@ -71,12 +71,12 @@
             }
 
             /* To change the font of the text in the <p> tags. */
-            p.a {
+            p.aFont {
                 font-family: 'Lucida Console';
             }
             
             /* To change the font of the text in the <footer> tags. */
-            p.f {
+            p.fFont {
                 font-family: "Copperplate", fantasy;
             }
 
@@ -91,12 +91,12 @@
             }
 
             /* To change the font and color of the text in the <dt> tags. */
-            #l {
+            #lFont {
                 font-family: 'Lucida Console';
             }
             
             /* To change the font and color of the text in the <dd> tags. */
-            dd.o {
+            dd.oFont {
                 font-family: 'Lucida Console';
                 color: rgb(0, 140, 255);
             }
