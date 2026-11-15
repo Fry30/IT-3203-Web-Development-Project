@@ -12,16 +12,16 @@
 </head>
 <body>
     
-    <div class="quiz-container">
-        <h1>Web Server Quiz</h1>
+    <div class="quizContainer">
+        <h1 style="text-align: center;" class="hFont">Web Server Quiz</h1>
         <form id="quiz-form">
 
         <!--The timer-->
         <div class="timer">Time Left: <span id="time">600</span>s</div>
 
-            <!-- Question 1 -->
+            <!--Question 1-->
             <div class="question">
-                <p>1. Who was the person that created the first web server?</p>
+                <p style="font-size: 20px;" class="a">1. Who was the person that created the first web server?</p>
                 <label>
                     <input type="radio" name="q1" value="a"> Robert McCool
                 </label><br>
@@ -30,15 +30,15 @@
                 </label><br>
                 <label>
                     <input type="radio" name="q1" value="c"> Matt Holt
-                </label>
+                </label><br>
                 <label>
                     <input type="radio" name="q1" value="d"> Greg Wilkins
                 </label>
             </div>
 
-             <!-- Question 2 -->
+             <!--Question 2-->
             <div class="question">
-                <p>2. Which web server was created for speed on Unix and Unix-like platforms?</p>
+                <p style="font-size: 20px;" class="a">2. Which web server was created for speed on Unix and Unix-like platforms?</p>
                 <label>
                     <input type="radio" name="q2" value="a"> Zeus Web Server
                 </label><br>
@@ -47,15 +47,15 @@
                 </label><br>
                 <label>
                     <input type="radio" name="q2" value="c"> Nginx
-                </label>
+                </label><br>
                 <label>
                     <input type="radio" name="q2" value="d"> Caddy
                 </label>
             </div>
 
-            <!-- Question 3 -->
+            <!--Question 3-->
             <div class="question">
-                <p>3. Which of the following is a Java web server?</p>
+                <p style="font-size: 20px;" class="a">3. Which of the following is a Java web server?</p>
                 <label>
                     <input type="radio" name="q3" value="a"> Lighttpd
                 </label><br>
@@ -64,34 +64,125 @@
                 </label><br>
                 <label>
                     <input type="radio" name="q3" value="c"> IIS Server
-                </label>
+                </label><br>
                 <label>
                     <input type="radio" name="q3" value="d"> Eclipse Jetty
                 </label>
             </div>
 
-            <!-- Question 4 -->
+            <!--Question 4-->
             <div class="question">
-                <p>4. Which of these things use the Client-Server Architecture?</p>
+                <p style="font-size: 20px;" class="a">4. Which of the following is one of the most common web servers used today?</p>
                 <label>
-                    <input type="checkbox" name="q4" value="a"> Internet of Things (IoT)
+                    <input type="radio" name="q4" value="a"> Nginx
                 </label><br>
                 <label>
-                    <input type="checkbox" name="q4" value="b"> Peer-to-Peer Networks
+                    <input type="radio" name="q4" value="b"> Undertow
                 </label><br>
                 <label>
-                    <input type="checkbox" name="q4" value="c"> Banking Systems
-                </label>
+                    <input type="radio" name="q4" value="c"> Lighttpd
+                </label><br>
                 <label>
-                    <input type="checkbox" name="q4" value="d"> Healthcare Systems
-                </label>
-                <label>
-                    <input type="checkbox" name="q4" value="e"> Local Hardware
+                    <input type="radio" name="q4" value="d"> H20
                 </label>
             </div>
-            <button type="button" onclick="checkAnswers()">Submit</button>
+
+            <!--Question 5-->
+            <div class="question">
+                <p style="font-size: 20px;" class="a">5. Which of these things use the Client-Server Architecture?</p>
+                <label>
+                    <input type="checkbox" name="q5" value="a"> Internet of Things (IoT)
+                </label><br>
+                <label>
+                    <input type="checkbox" name="q5" value="b"> Peer-to-Peer Networks
+                </label><br>
+                <label>
+                    <input type="checkbox" name="q5" value="c"> Banking Systems
+                </label><br>
+                <label>
+                    <input type="checkbox" name="q5" value="d"> Healthcare Systems
+                </label><br>
+                <label>
+                    <input type="checkbox" name="q5" value="e"> Local Hardware
+                </label>
+            </div>
+
+            <!--Question 6-->
+            <div class="question">
+                <p style="font-size: 20px;" class="a">6. Which of these was designed to increase the security for communication between web servers and web browsers?</p>
+                <label>
+                    <input type="radio" name="q6" value="a"> DNS
+                </label><br>
+                <label>
+                    <input type="radio" name="q6" value="b"> HTTP
+                </label><br>
+                <label>
+                    <input type="radio" name="q6" value="c"> HTTPS
+                </label><br>
+                <label>
+                    <input type="radio" name="q6" value="d"> Database
+                </label>
+            </div>
+
+            <!--Question 7-->
+            <div class="question">
+                <p style="font-size: 20px;" class="a">7. How much does Apache power all of the web servers?</p>
+                <label>
+                    <input type="radio" name="q7" value="a"> 50%
+                </label><br>
+                <label>
+                    <input type="radio" name="q7" value="b"> 80%
+                </label><br>
+                <label>
+                    <input type="radio" name="q7" value="c"> 15%
+                </label><br>
+                <label>
+                    <input type="radio" name="q7" value="d"> 35%
+                </label>
+            </div>
+
+            <!--Question 8-->
+            <div class="question">
+                <p style="font-size: 20px;" class="a">8. Which of the following about Apache Tomcat is true?</p>
+                <label>
+                    <input type="radio" name="q8" value="a"> Tomcat is a web server.
+                </label><br>
+                <label>
+                    <input type="radio" name="q8" value="b"> Tomcat is compatible with all Java technologies.
+                </label><br>
+                <label>
+                    <input type="radio" name="q8" value="c"> Tomcat has a lot of support for some Java APIs.
+                </label><br>
+                <label>
+                    <input type="radio" name="q8" value="d"> Tomcat is pay to use.
+                </label>
+            </div>
+
+            <!--Question 9-->
+            <div class="question">
+                <p style="font-size: 20px;" class="a">9. What role do DNSs and IP addresses do on a network?
+                    <input type="text" name="q9" placeholder="Type your answer" required></p>
+                <label>
+                   
+                </label><br>
+            </div>
+
+            <!--Question 10-->
+            <div class="question">
+                <p style="font-size: 20px;" class="a">10. What is Static Content?
+                    <input type="text" name="q10" placeholder="Type your answer" required></p>
+                <label>
+                   
+                </label><br>
+            </div>
+
+
+        <a type="button" onclick="checkAnswers()">Submit</a>
         </form>
         <div id="result"></div>
+        <br>
+        <a id="restart-button" type="button" hidden>Restart Quiz</a>
+        <a href="index.html">Home</a>
     </div>
     
 
