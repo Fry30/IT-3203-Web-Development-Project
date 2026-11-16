@@ -186,6 +186,7 @@ function endQuiz() {
         heading.textContent = "Incorrect answers:";
         resultDiv.append(heading);
 
+        // To show the answer the user chose, and the correct answer if the question was incorrect.
         const list = document.createElement("ul");
         for (const answer of incorrectAnswers) {
             const item = document.createElement("li");
