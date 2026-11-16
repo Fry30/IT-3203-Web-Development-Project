@@ -60,11 +60,8 @@ function calculateScore() {
 
             // To store the incorrect answers into an array to show them at the end.
             incorrectAnswers.push({
-                question: quizForm.querySelector(`input[name="${question}"]`)
-                    .closest(".question").querySelector("p").textContent.trim(),
-                yourAnswer: selected
-                    ? selected.closest("label").textContent.trim()
-                    : "N/A",
+                question: quizForm.querySelector(`input[name="${question}"]`).closest(".question").querySelector("p").textContent.trim(),
+                yourAnswer: selected ? selected.closest("label").textContent.trim(): "N/A",
                 correctAnswer: quizForm.querySelector(
                     `input[name="${question}"][value="${answers[question]}"]`
                 ).closest("label").textContent.trim()
@@ -84,16 +81,13 @@ function calculateScore() {
     } else {
 
         // To display the user's answer. If the user did not select an answer, a message will display.
-        const getQ5AnswerText = (values) => values.length
-            ? values.map((value) => quizForm.querySelector(
+        const getQ5AnswerText = (values) => values.length ? values.map((value) => quizForm.querySelector(
                 `input[name="q5"][value="${value}"]`
-            ).closest("label").textContent.trim()).join(", ")
-            : "N/A";
+            ).closest("label").textContent.trim()).join(", ") : "N/A";
 
         // To store the incorrect answers into an array to show them at the end.
         incorrectAnswers.push({
-            question: quizForm.querySelector('input[name="q5"]')
-                .closest(".question").querySelector("p").textContent.trim(),
+            question: quizForm.querySelector('input[name="q5"]').closest(".question").querySelector("p").textContent.trim(),
             yourAnswer: getQ5AnswerText(selectedCheckboxes),
             correctAnswer: getQ5AnswerText(answers.q5)
         });
@@ -110,10 +104,8 @@ function calculateScore() {
             // To store the incorrect answers into an array to show them at the end.
             incorrectAnswers.push({
                 question: quizForm.querySelector(`input[name="${mcQuestion}"]`)
-                    .closest(".question").querySelector("p").textContent.trim(),
-                yourAnswer: selected
-                    ? selected.closest("label").textContent.trim()
-                    : "N/A",
+                .closest(".question").querySelector("p").textContent.trim(),
+                yourAnswer: selected ? selected.closest("label").textContent.trim() : "N/A",
                 correctAnswer: quizForm.querySelector(
                     `input[name="${mcQuestion}"][value="${answers[mcQuestion]}"]`
                 ).closest("label").textContent.trim()
@@ -131,14 +123,10 @@ function calculateScore() {
             calculatedScore++;
         } else {
     
-            const questionText = answerInput
-                ?.closest(".question")
-                ?.querySelector("p")
-                ?.textContent.trim() || "Question";
+            const questionText = answerInput ?.closest(".question") ?.querySelector("p") ?.textContent.trim() || "Question";
             
             // To store the incorrect answers into an array to show them at the end.
-            incorrectAnswers.push({
-                question: questionText,
+            incorrectAnswers.push({ question: questionText,
 
                 // To display the user's answer. If the user did not select an answer, a message will display.
                 yourAnswer: textAnswer || "N/A",
@@ -177,7 +165,7 @@ function endQuiz() {
 
     // Shows the user his or her score and whether he or she passed the quiz.
     summary.textContent = `You scored ${score} out of ${totalQuestions}.` +
-        `${score > 5 ? " Congratulations! You passed!" : " Sorry. You failed."}`;
+    `${score > 5 ? " Congratulations! You passed!" : " Sorry. You failed."}`;
     resultDiv.append(summary);
     
     // To show the user the answers he or she got wrong.
@@ -190,8 +178,7 @@ function endQuiz() {
         const list = document.createElement("ul");
         for (const answer of incorrectAnswers) {
             const item = document.createElement("li");
-            item.textContent = `${answer.question} Your answer: ${answer.yourAnswer}. ` +
-                `Correct answer: ${answer.correctAnswer}.`;
+            item.textContent = `${answer.question} Your answer: ${answer.yourAnswer}. ` + `Correct answer: ${answer.correctAnswer}.`;
             list.append(item);
         }
         resultDiv.append(list);
