@@ -27,16 +27,14 @@
 <h1 id="tCenter" class="hFont">Other Web Server Products</h1>
 
 <!--The paragraphs users will see on the third page of the topics.-->
-<h3 class="tGray" id="eFont">Apache Tomcat</h3>
+<h3 class="tGray" id="eFont">IIS Server</h3>
 <p style="font-size: 20px" class="aFont">
-    Apache Tomcat is an open-source Java servelt container that was made by Sun Systems in 
-    1999. Tomcat is not a web server, but it can behave like one. What does a servelt container 
-    do you ask? Well, it provides a runtime environment for Java servlets which generates dynamic 
-    content and handles web requests in order to extend web server functionality. Tomcat's advantages 
-    include it being light and fast so that way it does not drain network resources, it is compatible 
-    with all Java technologies, and it is open-source and free to all users. There can also be disadvantages 
-    depending on your needs. This includes the limitation in enterprise-level features because it is not a 
-    full-featured web server and it lacks support for some Java APIs which are needed to handle complex tasks, 
+    In 1995, Microsoft created a web server called the Windows Internet Information Services 
+    Server or IIS server for short. Unlike Apache and nginx, IIS can access customer support 
+    directly from Microsoft, has access to the .NET framework, support for a range of security 
+    features, authentication mechanisms, and extensions. It also has strong security features, 
+    but it is only on Windows, and it can be more resource-intensive, meaning that it uses more 
+    resources, than other web servers.
 </p>
 
 <h3 class="tGray" id="eFont">Eclipse Jetty</h3>
@@ -50,25 +48,16 @@
     to make it play nicely with frameworks.
 </p>
 
-<h3 class="tGray" id="eFont">Undertow</h3>
+<h3 class="tGray" id="eFont">Apache Tomcat</h3>
 <p style="font-size: 20px" class="aFont">
-   Undertow is a high performance and flexible Java web server that was created in 2014 by 
-   JBoss/RedHat which is another open-source Java-based application server. It is also the 
-   default web server in the Wildfly Application Server which is a way to use the web server 
-   along with embedding it in your code. This web server was designed for blocking tasks 
-   which blocks program execution until it is finished, and non-blocking tasks which permits 
-   the program to continue running while the operation is ongoing. It also supports HTTP 2 out 
-   of the box, upgrades for HTTP, web sockets, and Servlet.
-</p>
-
-<h3 class="tGray" id="eFont">IIS Server</h3>
-<p style="font-size: 20px" class="aFont">
-    In 1995, Microsoft created a web server called the Windows Internet Information Services 
-    Server or IIS server for short. Unlike Apache and nginx, IIS can access customer support 
-    directly from Microsoft, has access to the .NET framework, support for a range of security 
-    features, authentication mechanisms, and extensions. It also has strong security features, 
-    but it is only on Windows, and it can be more resource-intensive, meaning that it uses more 
-    resources, than other web servers.
+    Apache Tomcat is an open-source Java servelt container that was made by Sun Systems in 
+    1999. Tomcat is not a web server, but it can behave like one. What does a servelt container 
+    do you ask? Well, it provides a runtime environment for Java servlets which generates dynamic 
+    content and handles web requests in order to extend web server functionality. Tomcat's advantages 
+    include it being light and fast so that way it does not drain network resources, it is compatible 
+    with all Java technologies, and it is open-source and free to all users. There can also be disadvantages 
+    depending on your needs. This includes the limitation in enterprise-level features because it is not a 
+    full-featured web server and it lacks support for some Java APIs which are needed to handle complex tasks, 
 </p>
 
 <h3 class="tGray" id="eFont">Lighttpd</h3>
@@ -82,6 +71,17 @@
     servers, Lighttpd has its disadvantages, it has less community support and documentation 
     because it isn’t as popular as other software options and it lacks the advanced features 
     and customizable modules that the other server software have.
+</p>
+
+<h3 class="tGray" id="eFont">Undertow</h3>
+<p style="font-size: 20px" class="aFont">
+   Undertow is a high performance and flexible Java web server that was created in 2014 by 
+   JBoss/RedHat which is another open-source Java-based application server. It is also the 
+   default web server in the Wildfly Application Server which is a way to use the web server 
+   along with embedding it in your code. This web server was designed for blocking tasks 
+   which blocks program execution until it is finished, and non-blocking tasks which permits 
+   the program to continue running while the operation is ongoing. It also supports HTTP 2 out 
+   of the box, upgrades for HTTP, web sockets, and Servlet.
 </p>
 
 <h3 class="tGray" id="eFont">Caddy</h3>
@@ -117,22 +117,37 @@
         <th width="100" colspan="2" class="tFont">Released</th>
     </tr>
     <tr>
-        <td width="100" class="d">IIS Server</td>
+        <td width="100" class="bFont">IIS Server</td>
         <td width="100" colspan="2" class="bFont">Microsoft</td>
         <td width="100" colspan="2" class="bFont">1995</td>
     </tr>
     <tr>
-        <td width="100" class="d">Lighttpd</td>
+        <td width="100" class="bFont">Eclipse Jetty</td>
+        <td width="100" colspan="2" class="bFont">Greg Wilkins</td>
+        <td width="100" colspan="2" class="bFont">1995</td>
+    </tr>
+    <tr>
+        <td width="100" class="bFont">Apache Tomcat</td>
+        <td width="100" colspan="2" class="bFont">Sun Systems</td>
+        <td width="100" colspan="2" class="bFont">1999</td>
+    </tr>
+    <tr>
+        <td width="100" class="bFont">Lighttpd</td>
         <td width="100" colspan="2" class="bFont">Jan Kneschke</td>
         <td width="100" colspan="2" class="bFont">March 2003</td>
     </tr>
     <tr>
-      <td width="100" class="d">Caddy</td>
+        <td width="100" class="bFont">Undertow</td>
+        <td width="100" colspan="2" class="bFont">JBoss/RedHat</td>
+        <td width="100" colspan="2" class="bFont">2014</td>
+    </tr>
+    <tr>
+      <td width="100" class="bFont">Caddy</td>
       <td width="100" colspan="2" class="bFont">Matt Holt</td>
       <td width="100" class="bFont">April 28, 2015</td>
     </tr>
     <tr>
-        <td width="100" class="d">H20</td>
+        <td width="100" class="bFont">H20</td>
         <td width="100" colspan="2" class="bFont">Kazuho Oku</td>
         <td width="100" colspan="2" class="bFont">February 18, 2015</td>   
     </tr>

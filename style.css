@@ -13,7 +13,8 @@
                 color: rgb(0, 140, 255);
             }
 
-            /* For the size, font, and placement of the buttons.*/
+            /* For the size, font, and placement of the buttons. A pointer to make the mouse appear when it hovers 
+            over a button is also in here.*/
             a{
                 display: inline-grid;
                 row-gap: 1px;
@@ -21,7 +22,7 @@
                 margin: 0; font-size: 30px;
                 font-family: "Copperplate", fantasy;
                 color: white;
-
+                cursor: pointer;
                 /* To have no lines under the words in the buttons. */
                 text-decoration: none;
             }

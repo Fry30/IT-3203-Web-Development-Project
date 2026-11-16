@@ -23,16 +23,31 @@ const answers = {
 // To store the incorrect answers.
 const incorrectAnswers = [];
 
+// To find and calculate the answers.
 const quizForm = document.getElementById("quiz-form");
+
+// For the timer.
 const timerEl = document.getElementById("time");
+
+// For the results.
 const resultDiv = document.getElementById("results");
+
+// For the restart button.
 const restartButton = document.getElementById("restart-button");
 
+// The amount of time for the quiz.
 let timeLeft = quizDuration;
+
+// To start and end the timer.
 let timerInterval;
+
+// The score for the quiz.
 let score = 0;
+
+// To end the quiz.
 let quizEnded = false;
 
+// This function calculates each of the questions for the score.
 function calculateScore() {
     let calculatedScore = 0;
 
@@ -67,6 +82,7 @@ function calculateScore() {
     if (q5IsCorrect) {
         calculatedScore++;
     } else {
+
         // To display the user's answer. If the user did not select an answer, a message will display.
         const getQ5AnswerText = (values) => values.length
             ? values.map((value) => quizForm.querySelector(
@@ -154,7 +170,8 @@ function endQuiz() {
     // To stop the timer.
     quizEnded = true;
     clearInterval(timerInterval);
-
+    
+    // To display the results.
     resultDiv.replaceChildren();
     const summary = document.createElement("p");
 
@@ -189,10 +206,12 @@ function endQuiz() {
     
     // To show the user how much time he or she spent on the quiz.
     const timeMessage = document.createElement("p");
-    timeMessage.textContent = `Time spent: ${minutes}:${seconds}.`;
+    timeMessage.textContent = `Time spent: ${minutes}:${seconds}`;
     resultDiv.append(timeMessage);
-
+    
+    // To make the restart button appear.
     restartButton.hidden = false;
+    
     quizForm.querySelectorAll("input, button").forEach((control) => {
         control.disabled = true;
     });
@@ -204,7 +223,8 @@ function startTimer() {
     timerInterval = setInterval(() => {
         timeLeft--;
         timerEl.textContent = timeLeft;
-
+        
+        // The quiz ends when the timer reaches zero.
         if (timeLeft <= 0) {
             score = calculateScore();
             endQuiz();
