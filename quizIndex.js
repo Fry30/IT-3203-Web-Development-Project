@@ -25,7 +25,7 @@ const incorrectAnswers = [];
 
 const quizForm = document.getElementById("quiz-form");
 const timerEl = document.getElementById("time");
-const resultDiv = document.getElementById("result");
+const resultDiv = document.getElementById("results");
 const restartButton = document.getElementById("restart-button");
 
 let timeLeft = quizDuration;
@@ -37,7 +37,7 @@ function calculateScore() {
     let calculatedScore = 0;
 
     // To check the multiple-choice questions.
-    for (const question of ["q1", "q2", "q3", "q4", "q6", "q7", "q8"]) {
+    for (const question of ["q1", "q2", "q3", "q4"]) {
         const selected = quizForm.querySelector(`input[name="${question}"]:checked`);
         if (selected?.value === answers[question]) {
             calculatedScore++;
@@ -73,12 +73,36 @@ function calculateScore() {
                 `input[name="q5"][value="${value}"]`
             ).closest("label").textContent.trim()).join(", ")
             : "N/A";
+
+        // To store the incorrect answers into an array to show them at the end.
         incorrectAnswers.push({
             question: quizForm.querySelector('input[name="q5"]')
                 .closest(".question").querySelector("p").textContent.trim(),
             yourAnswer: getQ5AnswerText(selectedCheckboxes),
             correctAnswer: getQ5AnswerText(answers.q5)
         });
+    }
+
+    // The second part of checking the multiple-choice questions so the questions are not out of order in the
+    // incorrect answers list.
+    for (const mcQuestion of ["q6", "q7", "q8"]) {
+        const selected = quizForm.querySelector(`input[name="${mcQuestion}"]:checked`);
+        if (selected?.value === answers[mcQuestion]) {
+            calculatedScore++;
+        } else {
+
+            // To store the incorrect answers into an array to show them at the end.
+            incorrectAnswers.push({
+                question: quizForm.querySelector(`input[name="${mcQuestion}"]`)
+                    .closest(".question").querySelector("p").textContent.trim(),
+                yourAnswer: selected
+                    ? selected.closest("label").textContent.trim()
+                    : "N/A",
+                correctAnswer: quizForm.querySelector(
+                    `input[name="${mcQuestion}"][value="${answers[mcQuestion]}"]`
+                ).closest("label").textContent.trim()
+            });
+        }
     }
 
     // To check the fill in the blank questions.
@@ -90,12 +114,13 @@ function calculateScore() {
         if (textAnswer === answers[textQuestion]) {
             calculatedScore++;
         } else {
-            // To store the incorrect answers into an array to show them at the end.
+    
             const questionText = answerInput
                 ?.closest(".question")
                 ?.querySelector("p")
                 ?.textContent.trim() || "Question";
-
+            
+            // To store the incorrect answers into an array to show them at the end.
             incorrectAnswers.push({
                 question: questionText,
 
@@ -114,7 +139,8 @@ function checkAnswers() {
     if (quizEnded) {
         return;
     }
-
+    
+    // This calls the function to calculate the score.
     score = calculateScore();
     endQuiz();
 }
@@ -124,7 +150,8 @@ function endQuiz() {
     if (quizEnded) {
         return;
     }
-
+    
+    // To stop the timer.
     quizEnded = true;
     clearInterval(timerInterval);
 
@@ -153,7 +180,7 @@ function endQuiz() {
 
         
     }
-    
+     // For the time spent on the quiz.
     const timeSpent = 600 - timeLeft;
     
     // To calculate the time spent.
@@ -203,120 +230,6 @@ function restartQuiz() {
     startTimer();
 }
 
+// To restart the quiz.
 restartButton.addEventListener("click", restartQuiz);
 startTimer();
-/*
-// The data for the questions.
-const quizData = [
-    {
-        question: "Who was the person that created the first web server CERN httpd?",
-        options: ["Robert McCool", "Tim Berners-Lee", "Matt Holt", "Greg Wilkins"],
-        answer: "Tim Berners-Lee"
-    },
-    {
-        question: "Which web server was created for speed on Unix and Unix-like platforms?",
-        options: ["Zeus Web Server", "Apache HTTP Server", "Nginx", "Caddy"],
-        answer: "Zeus Web Server"
-    },
-    {
-        question: "Which of the following is a Java web server?",
-        options: ["Lighttpd", "NCSA HTTPd", "IIS Server", "Eclipse Jetty"],
-        answer: "Eclipse Jetty"
-    },
-];
-
-const questionElement = document.getElementById("question");
-const optionsElement = document.getElementById("options");
-const submitButton = document.getElementById("submit");
-
-let currentQuestion = 0;
-let score = 0;
-
-let timeLeft = 600;
-let timerInterval;
-const timerEl = document.getElementById('time');
-const questionEl = document.querySelector('.question');
-const optionsEl = document.querySelector('.options');
-const resultMessage = document.getElementById('message');
-const resultEl = document.querySelector('.result');
-const scoreEl = document.getElementById('score');
-const restartButton = document.querySelector('.restart');
-
-// To load the question.
-function loadQuestion() {
-    if (currentQuestion >= quizData.length) {
-        endQuiz();
-        return;
-    }
-    clearInterval(timerInterval);
-    timeLeft = 600;
-    timerEl.textContent = timeLeft;
-    startTimer();
-    const currentQuiz = quizData[currentQuestion];
-    questionEl.textContent = currentQuiz.question;
-    optionsEl.innerHTML = ''; // Clear previous options
-    currentQuiz.options.forEach(option => {
-        const button = document.createElement('button');
-        button.classList.add('option');
-        button.textContent = option;
-        button.onclick = () => checkAnswer(option);
-        optionsEl.appendChild(button);
-    });
-}
-
-// Check the answer
-function checkAnswer(selectedOption) {
-    if (selectedOption === quizData[currentQuestion].answer) {
-        score++;
-    }
-    currentQuestion++;
-    loadQuestion();
-}
-
-// Start the timer
-function startTimer() {
-    timerInterval = setInterval(() => {
-        timeLeft--;
-        timerEl.textContent = timeLeft;
-        if (timeLeft <= 0) {
-            clearInterval(timerInterval);
-            endQuiz();
-        }
-    }, 1000);
-}
-
-// End the quiz and show the results
-function endQuiz() {
-    clearInterval(timerInterval);
-    questionEl.style.display = 'none';
-    optionsEl.style.display = 'none';
-    resultEl.style.display = 'block';
-    scoreEl.textContent = score;
-
-    if (score > 3) {
-        
-    }
-    restartButton.style.display = 'block';
-}
-
-// Restart the quiz
-restartButton.addEventListener('click', () => {
-    // Reset variables
-    currentQuestion = 0;
-    score = 0;
-    timeLeft = 600;
-    timerEl.textContent = timeLeft;
-
-    // Reset the display
-    questionEl.style.display = 'block';
-    optionsEl.style.display = 'flex'; // Ensure options are displayed correctly
-    resultEl.style.display = 'none';
-    restartButton.style.display = 'none';
-
-    // Load the first question
-    loadQuestion();
-});
-
-// Initialize the quiz with the first question
-loadQuestion();
-*/

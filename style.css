@@ -102,16 +102,16 @@
             }
             
             /* To change the font and color of the text in the <li> tags. */
-            li.s {
+            li.sFont {
                 font-family: 'Lucida Console';
             }
 
             /* To change the font of the text in the tables. */
-            th.t {
+            th.tFont {
                 font-family: 'Lucida Console';
             }
 
-            td.d {
+            td.bFont {
                 font-family: 'Lucida Console';
             }
 
@@ -140,116 +140,26 @@
             
             /* The structure of the quiz. */
             .quizContainer {
-            background-color: #f7f4f4f5;
-            padding: 20px;
-            border-radius: 8px;
-            justify-content: center;
-            align-items: center;
-            box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
-            max-width: 500px;
-            width: 100%;
-           }
-
-            .question {
-            margin-bottom: 15px;
-           }
-
-            #result {
-            margin-top: 20px;
-            font-weight: bold;
-            text-align: center;
-            }
-
-            /*
-            button {
-            display: inline-grid;
-                row-gap: 1px;
-                background-color: rgb(0, 140, 255); padding: 10px;
-                margin: 0; font-size: 30px;
-                font-family: "Copperplate", fantasy;
-                color: white;
-
-                /* To have no lines under the words in the buttons. */
-                /*text-decoration: none;
-           }
-           
-
-            button:hover {
-            background-color: #218838;
-            }
-            */
-            
-            /* For the struture of the quiz questions. */
-            /*.quiz {
+                background-color: #f7f4f4f5;
+                border:none;
+                margin-top: -500px;
+                margin-bottom: -500px;
+                padding: 500px;
+                border-radius: 0px;
+                justify-content: center;
+                align-items: center;
                 max-width: 500px;
-                margin: 0 auto;
-                padding: 20px;
-                background-color: gray;
-                border-radius: 5px;
-                box-shadow: 0 0 10px rgba(198, 222, 60, 0.2);
-            }
-
-            .quiz {
-            background: gray;
-            border-radius: 12px;
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-            width: 90%;
-            max-width: 600px;
-            padding: 20px;
-            text-align: center;
-            box-sizing: border-box;
-        }
-
+                width: 100%;
+           }
+            
+           /* To put space between each question. */
             .question {
-                font-size: 1.2em;
-                margin-bottom: 20px;
-            }
-
-            .options {
-                display: flex;
-                flex-direction: column;
-                gap: 10px;
-            }
-
-            .option {
-                padding: 10px;
-                border: 2px solid #ccc;
-                border-radius: 8px;
-                cursor: pointer;
-                transition: background-color 0.3s, color 0.3s;
-            }
-
-            .option:hover {
-                background-color: rgb(0, 140, 255);
-                color: #fff;
-            }
-
-            .timer {
-                font-size: 1.2em;
-                margin-bottom: 20px;
-                color: rgb(0, 140, 255);
-            }
-
-            .result {
-                font-size: 1.5em;
-                color: rgb(0, 140, 255);
-                display: none;
-            }
-
-            .restart {
-                background-color: rgb(0, 140, 255);
-                color: #fff;
-                border: none;
-                padding: 10px 20px;
-                font-size: 1em;
-                border-radius: 8px;
-                cursor: pointer;
+                margin-bottom: 15px;
+           }
+            
+            /* To add style to the results on the quiz. */
+            #results {
                 margin-top: 20px;
-                display: none;
+                font-family: 'Lucida Console';
+                text-align: center;
             }
-
-            .restart:hover {
-                color: rgb(0, 140, 255);
-                background-color: white;
-            }
-            */
