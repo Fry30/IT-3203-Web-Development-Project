@@ -257,6 +257,11 @@
 
             @media (min-width: 3440px) {
 
+              main, .page-content {
+                width: min(1440px, calc(100% - 64px));
+                margin: 0 auto;
+              }
+
               nav {
                 padding: 18px;
                 gap: 18px;
@@ -268,6 +273,7 @@
 
               h1 {
                 font-size: 64px;
+                margin: 40px 0 24px;
               }
 
               h3, p {
