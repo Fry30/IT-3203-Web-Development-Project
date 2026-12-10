@@ -196,8 +196,12 @@
               }
 
               p.aFont {
-                font-size: 1rem !important;
+                font-size: 1.25rem !important;
                 line-height: 1.6;
+              }
+
+              img {
+                width: 100%;
               }
 
               div, section {
