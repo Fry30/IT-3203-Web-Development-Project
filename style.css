@@ -3,9 +3,16 @@
                 color: gray;
             }
 
+            /* For responsive and mobile friendly design. */
+            * {
+                box-sizing: border-box;
+            }
+
             /* To change the background color of the entire website */
             body {
                 background-color: #f7f4f4f5;
+                margin: 0;
+                min-width: 0;
             }
             
             /* To change the color of the text in the lists. */
@@ -13,8 +20,8 @@
                 color: rgb(0, 140, 255);
             }
 
-            /* For the size, font, and placement of the buttons. A pointer to make the mouse appear when it hovers 
-            over a button is also in here.*/
+            /* For the size, font, and placement of the buttons. A pointer to make the mouse 
+            appear when it hovers over a button is also in here.*/
             a{
                 display: inline-grid;
                 row-gap: 1px;
@@ -130,6 +137,8 @@
             img {
                 display: block;
                 margin: auto;
+                max-width: 100%;
+                height: auto;
             }
 
             /* To change the color and make the footer bigger. */
@@ -143,14 +152,13 @@
             .quizContainer {
                 background-color: #f7f4f4f5;
                 border:none;
-                margin-top: -500px;
-                margin-bottom: -500px;
-                padding: 500px;
+                margin: 24px auto;
+                padding: 24px;
                 border-radius: 0px;
                 justify-content: center;
                 align-items: center;
-                max-width: 500px;
-                width: 100%;
+                max-width: 600px;
+                width: calc(100% - 32px);
            }
             
            /* To put space between each question. */
@@ -165,8 +173,80 @@
                 text-align: center;
             }
 
-            @media (max-width: 768px) {
-                .container {
-                    flex-direction: column
-                }
+            @media (max-width: 600px) {
+
+              nav {
+                padding: 8px;
+                gap: 8px;
+              }
+
+              nav a {
+                flex: 1 1 130px;
+                font-size: 18px;
+                text-align: center;
+              }
+
+              h1 {
+                font-size: 2rem;
+                margin-inline: 16px;
+              }
+
+              h3, p {
+                margin-inline: 16px;
+              }
+
+              p.aFont {
+                font-size: 1rem !important;
+                line-height: 1.6;
+              }
+
+              div, section {
+                border-width: 3px;
+              }
+
+              footer {
+                padding: 32px 16px;
+              }
+
+              footer p {
+                margin-inline: 0;
+              }
+
+              .quizContainer {
+                margin: 16px auto;
+                padding: 16px;
+                width: calc(100% - 24px);
+              }
+
+              .quizContainer h1 {
+                margin-inline: 0;
+              }
+
+              .question {
+                padding: 8px;
+              }
+
+              .question p {
+                margin-inline: 0;
+                font-size: 1rem !important;
+              }
+
+              .question label {
+                display: inline-block;
+                padding: 8px 0;
+                line-height: 1.4;
+              }
+
+              .question input[type = "text"] {
+                display: block;
+                width: 100%;
+                margin-top: 8px;
+                padding: 10px;
+              }
+
+              .quizContainer a {
+                font-size: 18px;
+                text-align: center;
+              }
+
             }
