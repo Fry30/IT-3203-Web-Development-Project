@@ -173,7 +173,7 @@
                 text-align: center;
             }
 
-            @media (min-width: 2560px) {
+            @media (max-width: 600px) {
 
               nav {
                 padding: 8px;
@@ -255,31 +255,31 @@
 
             }
 
-            @media (max-width: 600px) {
+            @media (min-width: 2560px) {
 
               nav {
-                padding: 8px;
-                gap: 8px;
+                padding: 18px;
+                gap: 18px;
               }
 
               nav a {
-                flex: 1 1 130px;
+                flex: 10 10 230px;
                 font-size: 18px;
                 text-align: center;
               }
 
               h1 {
-                font-size: 2rem;
-                margin-inline: 16px;
+                font-size: 12rem;
+                margin-inline: 26px;
               }
 
               h3, p {
-                margin-inline: 16px;
+                margin-inline: 26px;
               }
 
               p.aFont {
-                font-size: 1.25rem !important;
-                line-height: 1.6;
+                font-size: 2.25rem !important;
+                line-height: 2.2;
               }
 
               img {
@@ -287,11 +287,11 @@
               }
 
               div, section {
-                border-width: 3px;
+                border-width: 6px;
               }
 
               footer {
-                padding: 32px 16px;
+                padding: 62px 26px;
               }
 
               footer p {
@@ -299,8 +299,8 @@
               }
 
               .quizContainer {
-                margin: 16px auto;
-                padding: 16px;
+                margin: 26px auto;
+                padding: 26px;
                 width: calc(100% - 24px);
               }
 
@@ -309,7 +309,7 @@
               }
 
               .question {
-                padding: 8px;
+                padding: 18px;
               }
 
               .question p {
@@ -319,15 +319,15 @@
 
               .question label {
                 display: inline-block;
-                padding: 8px 0;
+                padding: 18px 0;
                 line-height: 1.4;
               }
 
               .question input[type = "text"] {
                 display: block;
                 width: 100%;
-                margin-top: 8px;
-                padding: 10px;
+                margin-top: 18px;
+                padding: 20px;
               }
 
               .quizContainer a {
