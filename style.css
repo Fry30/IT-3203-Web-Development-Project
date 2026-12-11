@@ -151,6 +151,17 @@
                 color:gray;
             }
 
+            /* To center the lists. */
+            .centerList {
+              width: fit-content;
+              margin: 0 auto;
+              text-align: center;
+            }
+
+            .centerList dd {
+              margin-left: 0;
+            }
+
             /* To center the images. */
             img {
                 display: block;
