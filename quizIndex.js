@@ -138,6 +138,31 @@ function calculateScore() {
     return calculatedScore;
 }
 
+// This function applies the answer colors after the quiz is submitted.
+function markAnswers() {
+    for (const question of ["q1", "q2", "q3", "q4", "q5", "q6", "q7", "q8"]) {
+        const correctAnswers = Array.isArray(answers[question])
+            ? answers[question]
+            : [answers[question]];
+
+        quizForm.querySelectorAll(`input[name="${question}"]`).forEach((input) => {
+            const label = input.closest("label");
+            if (correctAnswers.includes(input.value)) {
+                label.classList.add("correct");
+            } else if (input.checked) {
+                label.classList.add("incorrect");
+            }
+        });
+    }
+
+    for (const question of ["q9", "q10"]) {
+        const answerInput = quizForm.querySelector(`input[name="${question}"]`);
+        answerInput.classList.add(
+            answerInput.value.trim() === answers[question] ? "correct" : "incorrect"
+        );
+    }
+}
+
 // This function checks the answers after the quiz is done.
 function checkAnswers() {
     if (quizEnded) {
@@ -158,6 +183,9 @@ function endQuiz() {
     // To stop the timer.
     quizEnded = true;
     clearInterval(timerInterval);
+
+    // To show which answers are correct and incorrect.
+    markAnswers();
     
     // To display the results.
     resultDiv.replaceChildren();
@@ -225,6 +253,9 @@ function restartQuiz() {
     quizForm.reset();
     quizForm.querySelectorAll("input, button").forEach((control) => {
         control.disabled = false;
+    });
+    quizForm.querySelectorAll(".correct, .incorrect").forEach((element) => {
+        element.classList.remove("correct", "incorrect");
     });
 
     // How the timer and score will reset.

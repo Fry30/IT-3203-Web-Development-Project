@@ -173,6 +173,19 @@
                 text-align: center;
             }
 
+            /* Color of the text for the correct answers. */
+            .question label.correct,
+            .question input.correct {
+                color: green !important;
+            }
+
+            /* Color of the text for the incorrect answers. */
+            .question label.incorrect,
+            .question input.incorrect {
+                color: red !important;
+            }
+
+            /* To make the website user friendly on mobile devices. */
             @media (max-width: 600px) {
 
               nav {
@@ -254,7 +267,8 @@
               }
 
             }
-
+            
+            /* To make the website user friendly on widescreen monitors. */
             @media (min-width: 3440px) {
 
               body {
