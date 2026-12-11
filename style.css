@@ -40,6 +40,24 @@
                 background-color: white;
             }
 
+            /* To style the quiz action buttons. */
+            .quizButton {
+                display: inline-grid;
+                padding: 10px;
+                border: 2px solid rgb(0, 140, 255);
+                border-radius: 4px;
+                background-color: rgb(0, 140, 255);
+                font-family: "Copperplate", fantasy;
+                font-size: 30px;
+                color: white;
+                cursor: pointer;
+            }
+
+            .quizButton:hover {
+                background-color: white;
+                color: rgb(0, 140, 255);
+            }
+
             /* To make the boxes in the tables change colors when the mouse hovers over them. */
             tr:hover {
                 color: white;

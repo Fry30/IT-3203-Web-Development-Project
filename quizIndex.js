@@ -149,17 +149,19 @@ function markAnswers() {
             const label = input.closest("label");
             if (correctAnswers.includes(input.value)) {
                 label.classList.add("correct");
+                label.style.color = "green";
             } else if (input.checked) {
                 label.classList.add("incorrect");
+                label.style.color = "red";
             }
         });
     }
 
     for (const question of ["q9", "q10"]) {
         const answerInput = quizForm.querySelector(`input[name="${question}"]`);
-        answerInput.classList.add(
-            answerInput.value.trim() === answers[question] ? "correct" : "incorrect"
-        );
+        const isCorrect = answerInput.value.trim() === answers[question];
+        answerInput.classList.add(isCorrect ? "correct" : "incorrect");
+        answerInput.style.color = isCorrect ? "green" : "red";
     }
 }
 
@@ -206,7 +208,24 @@ function endQuiz() {
         const list = document.createElement("ul");
         for (const answer of incorrectAnswers) {
             const item = document.createElement("li");
-            item.textContent = `${answer.question} Your answer: ${answer.yourAnswer}. ` + `Correct answer: ${answer.correctAnswer}.`;
+            const questionText = document.createTextNode(`${answer.question} Your answer: `);
+            const yourAnswer = document.createElement("span");
+            yourAnswer.classList.add("incorrect");
+            yourAnswer.style.color = "red";
+            yourAnswer.textContent = answer.yourAnswer;
+            const correctAnswerText = document.createTextNode(". Correct answer: ");
+            const correctAnswer = document.createElement("span");
+            correctAnswer.classList.add("correct");
+            correctAnswer.style.color = "green";
+            correctAnswer.textContent = answer.correctAnswer;
+
+            item.append(
+                questionText,
+                yourAnswer,
+                correctAnswerText,
+                correctAnswer,
+                "."
+            );
             list.append(item);
         }
         resultDiv.append(list);
@@ -256,6 +275,7 @@ function restartQuiz() {
     });
     quizForm.querySelectorAll(".correct, .incorrect").forEach((element) => {
         element.classList.remove("correct", "incorrect");
+        element.style.removeProperty("color");
     });
 
     // How the timer and score will reset.
